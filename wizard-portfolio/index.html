@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10151c"><meta name="description" content="An interactive engineering portfolio exploring hardware design, software and machine learning.">
+<title>The Engineer's Hearth | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="projects.js"></script><script defer src="scene.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#dialogue">Skip to dialogue</a>
+<header class="site-header shell">
+  <a class="brand" href="#home" id="home-link" aria-label="Return to camp"><span class="brand-icon" aria-hidden="true">✦</span><span><strong id="owner-name">Engineering portfolio</strong><small>THE ENGINEER'S HEARTH</small></span></a>
+  <nav aria-label="Main navigation"><button class="nav-link active" id="nav-camp">Campfire</button><button class="nav-link" id="nav-all">Project index</button><button class="nav-link" id="nav-about">About</button><button class="sound" id="sound-toggle" aria-pressed="false" title="Toggle sound effects"><span aria-hidden="true">♫</span> <span id="sound-label">Sound off</span></button></nav>
+</header>
+<main class="shell" id="home">
+  <section class="intro"><div><div class="eyebrow"><span class="status-dot"></span> THE NIGHT IS YOUNG <span class="muted">/</span> EXPLORE THE ARCHIVE</div><h1>Every engineer has<br> a <em>story to tell.</em></h1><p>Take a seat by the fire. Choose a path and discover the projects, experiments and ideas I've brought to life.</p></div><div class="intro-aside"><span>VOL. I</span><span class="tiny-rule"></span><span>THE FIELD JOURNAL</span><span id="project-count">— PROJECTS</span></div></section>
+  <section class="game" aria-label="Interactive wizard portfolio">
+    <div class="scene-panel"><div class="scene-top"><span><i class="status-dot"></i> LIVE SCENE</span><span>01 / THE CLEARING</span></div>
+      <div class="scene-wrap"><canvas id="scene" width="480" height="300" role="img" aria-label="A pixel-art wizard sitting beside an animated campfire in a moonlit pine forest."></canvas><div class="scene-vignette"></div><div class="scene-caption"><span>✦ &nbsp; THE CLEARING</span><small>Somewhere between logic and legend.</small></div><div class="scene-hint" id="scene-mood">THE KEEPER AWAITS</div></div>
+      <div class="scene-bottom"><span><b>✧</b> THE ARCHIVIST <span class="muted">·</span> YOUR GUIDE</span><button id="motion-toggle" class="subtle" aria-pressed="false">Pause animation</button></div>
+    </div>
+    <div class="dialogue" id="dialogue"><div class="dialogue-header"><div class="avatar" aria-hidden="true"><canvas id="portrait" width="40" height="40"></canvas></div><div><span class="eyebrow">NPC / 01</span><h2>The Archivist</h2></div><span class="dialogue-indicator" aria-hidden="true">◆</span></div><div class="dialogue-body"><div class="chapter" id="chapter">CHAPTER 00 / THE INVITATION</div><p class="dialogue-text" id="dialogue-text" aria-live="polite"></p><div class="choices-label"><span>CHOOSE YOUR RESPONSE</span><span class="muted" id="choice-count"></span></div><div id="choices" class="choices"></div></div><div class="dialogue-footer"><button id="back-btn" class="subtle" hidden>← Back</button><span id="keyboard-hint">[1–4] TO CHOOSE</span><button id="reset-btn" class="subtle">↻ Restart</button></div></div>
+  </section>
+  <section class="archive" id="archive" aria-labelledby="archive-title"><div class="section-heading"><div><div class="eyebrow"><span class="gold">✧</span> THE FIELD JOURNAL</div><h2 id="archive-title">Choose a discipline</h2><p id="archive-description">Three paths through the archive. Every path leads to something built.</p></div><span class="archive-count" id="archive-count">03 PATHS</span></div><div class="card-grid" id="archive-grid"></div></section>
+  <footer class="site-footer"><span>BUILT WITH CURIOSITY <span class="gold">✦</span> <span id="footer-owner"></span></span><span>END OF TRANSMISSION <span class="muted">//</span> <button class="subtle" id="footer-top">BACK TO THE FIRE ↑</button></span></footer>
+</main>
+<dialog id="project-dialog" aria-labelledby="project-title"><div class="modal-top"><span class="eyebrow">FIELD JOURNAL / PROJECT RECORD</span><button id="close-project" class="close" aria-label="Close project">×</button></div><div id="project-content"></div></dialog>
+<noscript><p class="shell">This interactive portfolio requires JavaScript. Enable it to explore the project archive.</p></noscript>
+</body></html>
