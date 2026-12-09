@@ -2,7 +2,7 @@
 window.PORTFOLIO = {
   owner: "Dylan Sheridan",
   // Add real URLs when ready. Empty values are deliberately not displayed.
-  links: { github: "", linkedin: "", email: "", cv: "" },
+  links: { github: "https://github.com/DylShero", linkedin: "https://www.linkedin.com/in/dylan-sheridan2000/", email: "dsdylansheridan17@gmail.com", cv: "" },
   about: [
     "I'm an electronic and computer engineering graduate from DCU, with an MSc in High-Performance Computing (Distinction) from Trinity College Dublin.",
     "My interests span FPGA and digital design, software engineering, numerical computing and machine learning. I enjoy building systems from the underlying architecture up and exploring how software and hardware can work together."
