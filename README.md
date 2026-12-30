@@ -1,7 +1,3 @@
-# The Engineer's Hearth
-
-A static, responsive portfolio with an original animated pixel-art campsite, a branching wizard conversation, and a browsable project journal. No framework, dependencies, API keys, build step or external assets required.
-
 ## Run locally
 
 Open `index.html` in a browser, or serve the folder locally:
@@ -10,7 +6,7 @@ Open `index.html` in a browser, or serve the folder locally:
 python -m http.server 8000
 ```
 
-Then visit http://localhost:8000. (On Windows, `py -m http.server 8000` also works.)
+Then visit http://localhost:8000. 
 
 ## Add a project
 
@@ -48,9 +44,6 @@ To add a diagram or image, create an `assets` folder, copy your file into it, an
 - `projects.js` – editable project data, site identity and biography.
 - `app.js` – dialogue navigation, cards, detail modal, keyboard selection and optional audio.
 
-## Publish (GitHub Pages)
-
-Create a GitHub repository, upload the contents of this folder to its root, then in Settings > Pages choose Deploy from a branch, select `main` and `/ (root)`, and save. No server or build pipeline is needed. You can also use any static-site host.
 
 ## Controls
 
